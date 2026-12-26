@@ -18,27 +18,23 @@ A two-player X and O game for the desktop, written in Python. I made it to learn
 
 **1. Why I made it**
 
-- To learn how a desktop app reacts when someone clicks.
+I made this game to learn how a desktop application responds to clicks.
 
 **2. The basic idea**
 
-- The game is only nine squares, and each one is empty, X or O.
-- So the program needs to remember nine values and whose turn it is. The screen only shows them.
+The game has only nine squares, and each one is empty, X or O. The program therefore needs to remember nine values and whose turn it is. The screen only displays them.
 
 **3. What I chose, and why**
 
-- Python with Tkinter, because it comes with Python and makes simple windows and buttons.
-- I kept the game data separate from the buttons, so the rules are easy to check.
+I used Python with Tkinter, because it comes with Python and can create simple windows and buttons. I kept the game data separate from the buttons, so that the rules are easy to check.
 
 **4. How it works**
 
-- A player clicks a square. If it is already filled, the click is ignored.
-- The program saves the move, draws it and checks 8 lines: 3 rows, 3 columns and 2 diagonals.
-- It checks for a win before a draw, because the last move can fill the board and win at the same time.
+When a player clicks an empty square, the program saves the move, draws it, and checks the eight winning lines. It checks for a win before a draw, because the last move can fill the board and win at the same time.
 
 **5. What I would add**
 
-- A computer opponent, a score, and automatic tests for wins and draws.
+I would add a computer opponent, a score, and automatic tests for wins and draws.
 
 ## In one picture
 
