@@ -1,7 +1,27 @@
 # Tic-Tac-Toe
 
-<!-- summary -->
-# Summary
+**A two-player game with a clickable board that spots wins and draws, then resets for the next round.**
+
+[Source code](Software%20Implementation/Tic%20Tac%20Toe.py) | [Project page](https://samaythakur.vercel.app/#tic-tac-toe)
+
+| Made for |
+|---|
+| Practice project |
+
+## Contents
+
+1. [At a glance](#at-a-glance)
+2. [See it work](#see-it-work)
+3. [Understand the project](#understand-the-project)
+4. [How it works](#how-it-works)
+5. [Limits and next steps](#limits-and-next-steps)
+6. [Study guide](#study-guide)
+7. [Run it yourself](#run-it-yourself)
+8. [What is in this repository](#what-is-in-this-repository)
+
+**Short on time?** Read [At a glance](#at-a-glance). **Studying it?** Go in order, then answer the questions in the [Study guide](#study-guide) without looking.
+
+## At a glance
 
 - **Goal:** Learn how desktop interfaces respond to clicks.
 - **What I did:** Built a two-player game with win and draw detection in Python.
@@ -9,46 +29,101 @@
 - **Limit:** It has no computer opponent.
 - **Tools:** Python, Tkinter
 
-<!-- demo -->
-# Screenshot
+## See it work
 
 ![The Tic-Tac-Toe game](images/game.png)
 
-*Run it with `python "Software Implementation/Tic Tac Toe.py"`. It needs only Python.*
+*The game in progress.*
 
-# Project Overview 
-Developed a GUI-based Tic-Tac-Toe game using the Python programming language and the Tkinter library. The project provides an interactive interface where two players can play alternately using symbols X and O. The game includes turn-based logic, automatic winner detection, draw condition checking, and game reset functionality. It demonstrates the practical implementation of event-driven programming, GUI development, conditional statements, and game state management concepts in Python.
+## Understand the project
 
-# Project Flow
-1.Start the application and initialize the game board.
+### In simple words
 
-2.Create a 3×3 grid using Tkinter buttons.
+This is the simple X and O game, made as a small desktop app. Two players take turns clicking squares.
 
-3.Assign Player X as the first player.
+After each move, the program checks if someone has won or if the board is full. Then it shows the result and starts again. I made it to learn how apps respond to clicks.
 
-4.Detect button click events from the user.
+### Goal
 
-5.Update the selected cell with the current player's symbol.
+To learn how desktop interfaces respond to clicks, and how to keep a game’s state separate from what is on screen.
 
-6.Switch turns dynamically between Player X and Player O.
+## How it works
 
-7.Continuously check for:
-  -Row-wise win
-  -Column-wise win
-  -Diagonal wise win
-  
-8.If a player wins:
-  -Display winner message
-  -Reset the game automatically
-  
-9.If all cells are filled without a winner:
-  -Declare the match as a draw
-  -Reset the game
-  
-10.Repeat gameplay for a new match.
+### One turn, step by step
 
-# Result
-The Tic-Tac-Toe game was successfully implemented with a user-friendly graphical interface. The application correctly handled player turns, validated moves, detected winning conditions, identified draw situations, and automatically reset the game after completion. The project effectively demonstrated GUI programming and logical decision-making in Python.
+```mermaid
+flowchart TD
+    S0["<b>Click</b><br/>A player picks a square"]
+    S1["<b>Validate</b><br/>Filled squares are ignored"]
+    S2["<b>Update</b><br/>The move is saved and drawn"]
+    S3["<b>Check</b><br/>Rows, columns, diagonals, then a draw"]
+    S4["<b>Continue</b><br/>Switch player, or show the result and reset"]
+    S0 --> S1 --> S2 --> S3 --> S4
+```
 
-# Conclusion
-This project helped in understanding the fundamentals of Python GUI development using Tkinter and strengthened knowledge of event-driven programming and game logic implementation. It also improved problem-solving skills through the use of conditional checking, state management, and interactive user interface design. The project can be further enhanced by adding features such as single-player AI mode, score tracking, sound effects, and improved graphical styling.
+## Limits and next steps
+
+It has no computer opponent.
+
+### What I would add
+
+- Add a computer opponent and score tracking.
+- Add automatic tests for the win and draw checks.
+
+## Study guide
+
+### Words to know
+
+| Term | Plain meaning |
+|---|---|
+| **Tkinter** | The tool for windows and buttons that comes with Python |
+| **Event** | Something the program reacts to, such as a click |
+| **State** | What the program remembers, such as the board and whose turn it is |
+| **Minimax** | A method that looks ahead at every possible move |
+
+### What I learned
+
+- Keep the game’s data separate from what is on screen. It makes the rules easier to check.
+
+### Test yourself
+
+Answer out loud first, then open the answer.
+
+<details>
+<summary><b>Why store the board separately from the buttons?</b></summary>
+
+The rules only need the data. Keeping it separate makes win and draw checks simple.
+
+</details>
+
+<details>
+<summary><b>Why check for a win before a draw?</b></summary>
+
+The last move can fill the board and win at the same time. Checking the win first gives the right result.
+
+</details>
+
+<details>
+<summary><b>How would you add a computer player?</b></summary>
+
+Start with random legal moves, then use minimax, which looks ahead at every possible move.
+
+</details>
+
+## Run it yourself
+
+You need only Python 3.
+
+```
+python "Software Implementation/Tic Tac Toe.py"
+```
+
+## What is in this repository
+
+| File | What it is |
+|---|---|
+| [Tic Tac Toe.py](Software%20Implementation/Tic%20Tac%20Toe.py) | The full game in one file |
+
+---
+
+Built by [Samay Thakur](https://github.com/samaythakur). More projects on [samaythakur.vercel.app](https://samaythakur.vercel.app/).
