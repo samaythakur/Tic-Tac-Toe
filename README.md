@@ -15,11 +15,11 @@
 3. [Understand the project](#understand-the-project)
 4. [How it works](#how-it-works)
 5. [Limits and next steps](#limits-and-next-steps)
-6. [Study guide](#study-guide)
+6. [Terms and takeaways](#terms-and-takeaways)
 7. [Run it yourself](#run-it-yourself)
 8. [What is in this repository](#what-is-in-this-repository)
 
-**Short on time?** Read [At a glance](#at-a-glance). **Studying it?** Go in order, then answer the questions in the [Study guide](#study-guide) without looking.
+**Short on time?** Read [At a glance](#at-a-glance). New words are explained in [Terms and takeaways](#terms-and-takeaways).
 
 ## At a glance
 
@@ -70,7 +70,7 @@ It has no computer opponent.
 - Add a computer opponent and score tracking.
 - Add automatic tests for the win and draw checks.
 
-## Study guide
+## Terms and takeaways
 
 ### Words to know
 
@@ -84,31 +84,6 @@ It has no computer opponent.
 ### What I learned
 
 - Keep the game’s data separate from what is on screen. It makes the rules easier to check.
-
-### Test yourself
-
-Answer out loud first, then open the answer.
-
-<details>
-<summary><b>Why store the board separately from the buttons?</b></summary>
-
-The rules only need the data. Keeping it separate makes win and draw checks simple.
-
-</details>
-
-<details>
-<summary><b>Why check for a win before a draw?</b></summary>
-
-The last move can fill the board and win at the same time. Checking the win first gives the right result.
-
-</details>
-
-<details>
-<summary><b>How would you add a computer player?</b></summary>
-
-Start with random legal moves, then use minimax, which looks ahead at every possible move.
-
-</details>
 
 ## Run it yourself
 
