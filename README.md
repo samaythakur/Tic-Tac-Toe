@@ -1,33 +1,12 @@
 # Tic-Tac-Toe
 
-**A two-player game with a clickable board that spots wins and draws, then resets for the next round.**
+A two-player X and O game for the desktop, written in Python. I made it to learn how apps respond to clicks. It finds wins and draws and then starts again. There is no computer opponent.
 
 [Source code](Software%20Implementation/Tic%20Tac%20Toe.py) | [Project page](https://samaythakur.vercel.app/#tic-tac-toe)
 
-| Made for |
-|---|
-| Practice project |
-
-## Contents
-
-1. [At a glance](#at-a-glance)
-2. [See it work](#see-it-work)
-3. [Understand the project](#understand-the-project)
-4. [How it works](#how-it-works)
-5. [Limits and next steps](#limits-and-next-steps)
-6. [Terms and takeaways](#terms-and-takeaways)
-7. [Run it yourself](#run-it-yourself)
-8. [What is in this repository](#what-is-in-this-repository)
-
-**Short on time?** Read [At a glance](#at-a-glance). New words are explained in [Terms and takeaways](#terms-and-takeaways).
-
-## At a glance
-
-- **Goal:** Learn how desktop interfaces respond to clicks.
-- **What I did:** Built a two-player game with win and draw detection in Python.
-- **Result:** A working game in one short file.
-- **Limit:** It has no computer opponent.
-- **Tools:** Python, Tkinter
+| Made for | Tools |
+|---|---|
+| Practice project | Python, Tkinter |
 
 ## See it work
 
@@ -35,21 +14,24 @@
 
 *The game in progress.*
 
-## Understand the project
+## The project, start to end
 
-### In simple words
+**1. Why I made it**<br>
+To learn how a desktop app reacts when someone clicks.
 
-This is the simple X and O game, made as a small desktop app. Two players take turns clicking squares.
+**2. How it works**<br>
+Two players take turns. When a square is clicked, the program checks that it is empty, saves the move and draws it.
 
-After each move, the program checks if someone has won or if the board is full. Then it shows the result and starts again. I made it to learn how apps respond to clicks.
+**3. How it finds a winner**<br>
+After every move it checks the 8 winning lines: three rows, three columns and two diagonals. It checks for a win before a draw, because the last move can do both.
 
-### Goal
+**4. The main choice**<br>
+I kept the board’s data separate from the buttons on screen, so the rules are easy to check.
 
-To learn how desktop interfaces respond to clicks, and how to keep a game’s state separate from what is on screen.
+**5. What I would add**<br>
+A computer opponent, a score, and automatic tests for wins and draws.
 
-## How it works
-
-### One turn, step by step
+## In one picture
 
 ```mermaid
 flowchart TD
@@ -61,29 +43,23 @@ flowchart TD
     S0 --> S1 --> S2 --> S3 --> S4
 ```
 
-## Limits and next steps
+## More details
 
-It has no computer opponent.
+Click a line to open it.
 
-### What I would add
+<details>
+<summary><b>Questions you might have</b></summary>
 
-- Add a computer opponent and score tracking.
-- Add automatic tests for the win and draw checks.
+**Why store the board separately from the buttons?**<br>
+The rules only need the data. Keeping it separate makes win and draw checks simple.
 
-## Terms and takeaways
+**Why check for a win before a draw?**<br>
+The last move can fill the board and win at the same time. Checking the win first gives the right result.
 
-### Words to know
+**How would you add a computer player?**<br>
+Start with random legal moves, then use minimax, which looks ahead at every possible move.
 
-| Term | Plain meaning |
-|---|---|
-| **Tkinter** | The tool for windows and buttons that comes with Python |
-| **Event** | Something the program reacts to, such as a click |
-| **State** | What the program remembers, such as the board and whose turn it is |
-| **Minimax** | A method that looks ahead at every possible move |
-
-### What I learned
-
-- Keep the game’s data separate from what is on screen. It makes the rules easier to check.
+</details>
 
 ## Run it yourself
 
