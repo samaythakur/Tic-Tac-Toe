@@ -1,5 +1,14 @@
 # Tic-Tac-Toe
 
+<!-- summary -->
+# Summary
+
+- **Goal:** Learn how desktop interfaces respond to clicks.
+- **What I did:** Built a two-player game with win and draw detection in Python.
+- **Result:** A working game in one short file.
+- **Limit:** It has no computer opponent.
+- **Tools:** Python, Tkinter
+
 <!-- demo -->
 # Screenshot
 
