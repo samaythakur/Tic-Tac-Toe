@@ -1,5 +1,12 @@
 # Tic-Tac-Toe
 
+<!-- demo -->
+# Screenshot
+
+![The Tic-Tac-Toe game](images/game.png)
+
+*Run it with `python "Software Implementation/Tic Tac Toe.py"`. It needs only Python.*
+
 # Project Overview 
 Developed a GUI-based Tic-Tac-Toe game using the Python programming language and the Tkinter library. The project provides an interactive interface where two players can play alternately using symbols X and O. The game includes turn-based logic, automatic winner detection, draw condition checking, and game reset functionality. It demonstrates the practical implementation of event-driven programming, GUI development, conditional statements, and game state management concepts in Python.
 
