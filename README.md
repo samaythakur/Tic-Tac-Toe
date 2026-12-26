@@ -36,17 +36,15 @@ When a player clicks an empty square, the program saves the move, draws it, and 
 
 I would add a computer opponent, a score, and automatic tests for wins and draws.
 
-## In one picture
+## The steps at a glance
 
-```mermaid
-flowchart LR
-    S0["<b>Click</b><br/>A player picks a square"]
-    S1["<b>Validate</b><br/>Filled squares are ignored"]
-    S2["<b>Update</b><br/>The move is saved and drawn"]
-    S3["<b>Check</b><br/>Rows, columns, diagonals, then a draw"]
-    S4["<b>Continue</b><br/>Switch player, or show the result and reset"]
-    S0 --> S1 --> S2 --> S3 --> S4
-```
+| Step | What happens |
+|---|---|
+| **1. Click** | A player picks a square |
+| **2. Validate** | Filled squares are ignored |
+| **3. Update** | The move is saved and drawn |
+| **4. Check** | Rows, columns, diagonals, then a draw |
+| **5. Continue** | Switch player, or show the result and reset |
 
 ## More details
 
