@@ -14,7 +14,7 @@ A two-player X and O game for the desktop, written in Python. I made it to learn
 
 *The game in progress.*
 
-## The project, start to end
+## Project walkthrough
 
 ### 1. Why I made it
 
