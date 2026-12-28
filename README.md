@@ -4,9 +4,9 @@ A two-player X and O game for the desktop, written in Python. I made it to learn
 
 [Source code](Software%20Implementation/Tic%20Tac%20Toe.py) | [Project page](https://samaythakur.vercel.app/#tic-tac-toe)
 
-| Made for | When | Tools |
-|---|---|---|
-| Practice project | April 2024 | Python, Tkinter |
+| When | Tools |
+|---|---|
+| April 2024 | Python, Tkinter |
 
 ## See it work
 
