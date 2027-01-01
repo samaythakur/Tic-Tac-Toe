@@ -1,6 +1,6 @@
 # Tic-Tac-Toe
 
-A two-player X and O game for the desktop, written in Python. I made it to learn how apps respond to clicks. It finds wins and draws and then starts again. There is no computer opponent.
+This is a two-player desktop game built with Python and Tkinter. It detects wins and draws automatically and resets itself after every round.
 
 [Source code](Software%20Implementation/Tic%20Tac%20Toe.py) | [Project page](https://samaythakur.vercel.app/#tic-tac-toe)
 
@@ -8,47 +8,31 @@ A two-player X and O game for the desktop, written in Python. I made it to learn
 |---|---|
 | April 2024 | Python, Tkinter |
 
-## See it work
+## Demonstration
 
 ![The Tic-Tac-Toe game](images/game.png)
 
 *The game in progress.*
 
-## Project walkthrough
+## Introduction
 
-### 1. Why I made it
+I developed this game to learn how a desktop application responds to user actions, such as mouse clicks.
 
-I made this game to learn how a desktop application responds to clicks.
+## Program design
 
-### 2. The basic idea
+The game has nine squares, and each one is empty, X or O. The program only needs to store these nine values and whose turn it is, and the screen shows them. I used Tkinter because it comes with Python and makes simple windows and buttons. The game data was kept separate from the screen, so that the rules are easy to check.
 
-The game has only nine squares, and each one is empty, X or O. The program therefore needs to remember nine values and whose turn it is. The screen only displays them.
+When a player selects a square, the program first checks whether it is empty. It then records the move, displays it, and checks the eight winning lines: three rows, three columns and two diagonals. A win is checked before a draw, because the final move can complete a line and fill the board at the same time.
 
-### 3. What I chose, and why
+## Limitations and future work
 
-I used Python with Tkinter, because it comes with Python and can create simple windows and buttons. I kept the game data separate from the buttons, so that the rules are easy to check.
+The game needs two players and does not keep a score between rounds. Planned extensions are a computer opponent, a score record, and automated tests for wins and draws.
 
-### 4. How it works
+The [project page](https://samaythakur.vercel.app/#tic-tac-toe) gives the complete explanation, with pictures and references.
 
-When a player clicks an empty square, the program saves the move, draws it, and checks the eight winning lines. It checks for a win before a draw, because the last move can fill the board and win at the same time.
+## Technical details
 
-### 5. What I would add
-
-I would add a computer opponent, a score, and automatic tests for wins and draws.
-
-## The steps at a glance
-
-| Step | What happens |
-|---|---|
-| **1. Click** | A player picks a square |
-| **2. Validate** | Filled squares are ignored |
-| **3. Update** | The move is saved and drawn |
-| **4. Check** | Rows, columns, diagonals, then a draw |
-| **5. Continue** | Switch player, or show the result and reset |
-
-## More details
-
-Click a line to open it.
+Select a line to open it.
 
 <details>
 <summary><b>Step by step</b></summary>
@@ -65,28 +49,18 @@ Click a line to open it.
 </details>
 
 <details>
-<summary><b>Limits</b></summary>
+<summary><b>Terms</b></summary>
 
-- There is no computer opponent, so it needs two people.
-- It does not keep a score between games.
-- X always plays first.
-- The rules have no automatic tests yet.
-
-</details>
-
-<details>
-<summary><b>Terms used</b></summary>
-
-| Term | Plain meaning |
+| Term | Definition |
 |---|---|
-| **Tkinter** | The tool for windows and buttons that comes with Python |
-| **Event** | Something the program reacts to, such as a click |
-| **State** | What the program remembers: the board and whose turn it is |
-| **Minimax** | A method that looks ahead at every possible move, useful for a computer opponent |
+| **Tkinter** | Tkinter is the tool for windows and buttons that comes with Python. |
+| **Event** | An event is an action to which the program responds, such as a click. |
+| **State** | The state is the information held by the program, which is the board and the current player. |
+| **Minimax** | Minimax is a method that looks ahead at every possible move. It is useful for a computer opponent. |
 
 </details>
 
-## Run it yourself
+## How to run it
 
 You need only Python 3.
 
@@ -94,7 +68,7 @@ You need only Python 3.
 python "Software Implementation/Tic Tac Toe.py"
 ```
 
-## What is in this repository
+## Repository contents
 
 | File | What it is |
 |---|---|
